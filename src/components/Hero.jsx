@@ -27,7 +27,7 @@ function Hero() {
         <h1 className="hero-name">Alex Mwangi</h1>
         <h2 key={index} className="hero-title">{roles[index]}</h2>
         <p className="hero-text">
-          I'm studying Computer Science at Kiambu National Polytechnic. I enjoy
+          I'm studying Computer Science at Kiambu National Polytechnic, awaiting Graduation. I enjoy
           building web apps and working with databases.
         </p>
         <div className="hero-buttons">
