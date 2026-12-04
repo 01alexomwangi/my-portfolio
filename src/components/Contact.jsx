@@ -5,7 +5,7 @@ const contactLinks = [
   { label: 'GitHub', value: 'https://github.com/01alexomwangi', href: 'https://github.com/01alexomwangi' },
   { label: 'LinkedIn', value: 'Updating Soon', href: 'Updating soon' },
   { label: 'Whatsapp', value: 'M_Aleko_K' },
-  { label: 'Phone Number', value: '+254745504343', },
+  { label: 'Phone Number', value: '+254757154626', },
 ]
 
 function Contact() {
@@ -31,7 +31,7 @@ function Contact() {
         ))}
       </div>
       <footer className="footer">
-        © {new Date().getFullYear()} Alex Mwangi. Built By MK.
+        © {new Date().getFullYear()} Alex Mwangi. Built By Alex.
       </footer>
     </section>
   )
