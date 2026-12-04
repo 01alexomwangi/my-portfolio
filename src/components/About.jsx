@@ -7,7 +7,7 @@ function About() {
       <div className="about-content">
         <div className="about-text">
           <p>
-            I'm a Computer Science student at Kiambu National Polytechnic.
+            I'm a Computer Science student at Kiambu National Polytechnic, awaiting Graduation.
             I like turning ideas into working software, and I'm learning
             something new with every project I build.
           </p>

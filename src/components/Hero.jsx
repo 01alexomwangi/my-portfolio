@@ -4,8 +4,9 @@ import { FaDownload } from 'react-icons/fa'
 
 const roles = [
   'Computer Science Student',
-  'Web Developer',
   'Database Enthusiast',
+  'Software Developer',
+
 ]
 
 function Hero() {
