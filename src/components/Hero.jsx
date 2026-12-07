@@ -34,7 +34,7 @@ function Hero() {
           <a href="#projects" className="btn btn-primary">View my work</a>
           <a href="#contact" className="btn btn-outline">Contact me</a>
           <a href="/Alex-Mwangi-Resume.pdf" className="btn btn-ghost" download>
-          <FaDownload /> Download CV
+          <FaDownload /> Download Resume
         </a>
 </div>
       </div>
